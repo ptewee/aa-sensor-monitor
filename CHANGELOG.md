@@ -1,9 +1,11 @@
 # Changelog
 
-All notable releases of [AA Sensor Monitor](https://github.com/ptewee/aa-sensor-monitor).  
-Full notes for each version live under [release-notes/](release-notes/) and must match the tag (e.g. **v2.7.2** → `release-notes/v2.7.2.md`, not an older file).
+All notable changes are documented **per release**. Full write-ups live under [`releases/`](releases/).
 
-## [1.0.0](https://github.com/ptewee/aa-sensor-monitor/releases/tag/v1.0.0) — 2026-12-28
+## v1.0.0
 
-- Initial release: root-backed logcat + Gearhead `dumpsys` monitoring, sensor summary chips, session export.
-- See [release-notes/v1.0.0.md](release-notes/v1.0.0.md).
+**2026-12-28** · [release notes](releases/v1.0.0.md) · [GitHub](https://github.com/ptewee/aa-sensor-monitor/releases/tag/v1.0.0)
+
+- Initial release: root logcat filtering, Gearhead dumpsys polling, UI tabs/chips, session export.
+
+*(When you ship v1.0.1 or v2.7.2, add a new `## v…` section here and a matching `releases/v….md`—do not edit older sections to describe a newer version.)*

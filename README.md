@@ -15,11 +15,21 @@ Additionally:
 - Connect the phone to the head unit (USB or wireless) before or during monitoring.
 - Allow **notifications** for the foreground-service indicator (Android 13+).
 
+## Releases
+
+Each version has **its own** highlights in the repo and on GitHub—e.g. [v1.0.0](releases/v1.0.0.md) documents only what shipped in 1.0.0, not a prior or later tag.
+
+| Version | Notes | APK |
+|---------|--------|-----|
+| **v1.0.0** | [releases/v1.0.0.md](releases/v1.0.0.md) | [GitHub Release](https://github.com/ptewee/aa-sensor-monitor/releases/tag/v1.0.0) |
+
+See [CHANGELOG.md](CHANGELOG.md) for a short index; [releases/README.md](releases/README.md) explains how to add the next version (`releases/vX.Y.Z.md` + tag `vX.Y.Z`).
+
+**Latest:** [github.com/ptewee/aa-sensor-monitor/releases/latest](https://github.com/ptewee/aa-sensor-monitor/releases/latest)
+
 ## Install from release
 
-Download **`aa-sensor-monitor.apk`** from the latest [GitHub release](https://github.com/ptewee/aa-sensor-monitor/releases/latest). Each release page has notes for **that version only** (see [CHANGELOG.md](CHANGELOG.md) and [release-notes/](release-notes/)).
-
-Then install:
+Download **`aa-sensor-monitor.apk`** from the [latest GitHub release](https://github.com/ptewee/aa-sensor-monitor/releases/latest) (or a specific version from the table above), then:
 
 ```bash
 adb install -r aa-sensor-monitor.apk
@@ -55,14 +65,6 @@ Release APK: `app\build\outputs\apk\release\app-release.apk`
 | Dumpsys | Full gearhead service dump on a timer (root only) |
 
 Session files are stored on-device under the app’s private storage, not uploaded automatically.
-
-## Release history
-
-| Version | Date | Summary | Notes |
-|---------|------|---------|--------|
-| [1.0.0](https://github.com/ptewee/aa-sensor-monitor/releases/tag/v1.0.0) | 2026-12-28 | Initial release — logcat filters, dumpsys polling, session export | [v1.0.0.md](release-notes/v1.0.0.md) |
-
-When cutting a new release (e.g. **v2.7.2**), add `release-notes/v2.7.2.md` and a matching row here—do not point GitHub Releases or this table at notes written for an older version.
 
 ## License
 
