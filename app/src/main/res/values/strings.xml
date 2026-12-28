@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AA Sensor Monitor</string>
+    <string name="monitor_notification_title">Android Auto sensor monitor</string>
+    <string name="monitor_notification_text">Capturing logcat and gearhead dumpsys</string>
+    <string name="action_start">Start monitoring</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_clear">Clear display</string>
+    <string name="action_share_log">Share session file</string>
+    <string name="hint_root">Root (su) is used to read system logcat and run dumpsys. Grant when Magisk prompts.</string>
+    <string name="hint_safety">Use only when parked or with a passenger. Do not interact with the phone while driving.</string>
+    <string name="tab_live">Live hits</string>
+    <string name="tab_dumpsys">Dumpsys</string>
+    <string name="tab_all_log">Filtered log</string>
+    <string name="status_idle">Idle</string>
+    <string name="status_running">Monitoring…</string>
+</resources>
