@@ -20,7 +20,7 @@ Additionally:
 Download **`aa-sensor-monitor.apk`** from the latest [GitHub release](https://github.com/ptewee/aa-sensor-monitor/releases/latest), then:
 
 ```bash
-adb install -r app-release.apk
+adb install -r aa-sensor-monitor.apk
 ```
 
 Or install the APK directly on the device (enable “Install unknown apps” for your browser/files app if needed).
